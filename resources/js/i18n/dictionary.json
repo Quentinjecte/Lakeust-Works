@@ -136,8 +136,8 @@
     "en": "Track. Observe. Prepare. Contain."
   },
   "project.hunt.p1": {
-    "fr": "Jurassic Containment est un jeu coopératif de chasse en première personne. Rejoignez une équipe de contractants envoyés sur des zones isolées pour localiser, traquer et contenir des spécimens dangereux.",
-    "en": "Jurassic Containment is a first-person co-op hunting game. Join a team of contractors sent to isolated zones to locate, track and contain dangerous specimens."
+    "fr": "Lakeust Hunt: Containment est un jeu coopératif de chasse en première personne. Rejoignez une équipe de contractants envoyés sur des zones isolées pour localiser, traquer et contenir des spécimens dangereux.",
+    "en": "Lakeust Hunt: Containment is a first-person co-op hunting game. Join a team of contractors sent to isolated zones to locate, track and contain dangerous specimens."
   },
   "project.hunt.p2": {
     "fr": "Chaque mission vous demande de vous adapter au terrain, à votre équipement et surtout à votre cible.",
@@ -192,8 +192,8 @@
     "en": "The forest is silent. Too silent."
   },
   "project.atmo.p2": {
-    "fr": "Entre les arbres, quelque chose bouge. Vous ne savez pas encore quoi. Vous savez seulement que vous n'avez pas beaucoup de temps. Jurassic Containment cherche à construire une tension constante autour de la chasse, de l'exploration et de l'inconnu.",
-    "en": "Between the trees, something moves. You don't know what yet. You only know you don't have much time. Jurassic Containment aims to build a constant tension around the hunt, the exploration and the unknown."
+    "fr": "Entre les arbres, quelque chose bouge. Vous ne savez pas encore quoi. Vous savez seulement que vous n'avez pas beaucoup de temps. Lakeust Hunt: Containment cherche à construire une tension constante autour de la chasse, de l'exploration et de l'inconnu.",
+    "en": "Between the trees, something moves. You don't know what yet. You only know you don't have much time. Lakeust Hunt: Containment aims to build a constant tension around the hunt, the exploration and the unknown."
   },
   "project.prep.label": {
     "fr": "Préparation",
@@ -288,8 +288,8 @@
     "en": "Your reputation opens access to more dangerous operations — and bigger rewards."
   },
   "project.ui.lead": {
-    "fr": "Dans Jurassic Containment, l'interface ne se contente pas d'afficher des informations. Elle fait partie de l'univers. Du quartier général aux briefings de mission, chaque écran est conçu comme un outil utilisé par les contractants de Lakeust BioGen.",
-    "en": "In Jurassic Containment, the interface doesn't just display information. It's part of the world. From headquarters to mission briefings, every screen is designed as a tool used by Lakeust BioGen's contractors."
+    "fr": "Dans Lakeust Hunt: Containment, l'interface ne se contente pas d'afficher des informations. Elle fait partie de l'univers. Du quartier général aux briefings de mission, chaque écran est conçu comme un outil utilisé par les contractants de Lakeust BioGen.",
+    "en": "In Lakeust Hunt: Containment, the interface doesn't just display information. It's part of the world. From headquarters to mission briefings, every screen is designed as a tool used by Lakeust BioGen's contractors."
   },
   "project.gallery.title": {
     "fr": "Galerie",
@@ -300,8 +300,8 @@
     "en": "Drag · arrows · ← →"
   },
   "project.dev.lead": {
-    "fr": "Jurassic Containment est actuellement en développement. Le projet évolue progressivement autour de plusieurs axes :",
-    "en": "Jurassic Containment is currently in development. The project is progressively evolving around several axes:"
+    "fr": "Lakeust Hunt: Containment est actuellement en développement. Le projet évolue progressivement autour de plusieurs axes :",
+    "en": "Lakeust Hunt: Containment is currently in development. The project is progressively evolving around several axes:"
   },
   "project.dev.gameplay": {
     "fr": "Développer les mécaniques de chasse, de capture et de coopération.",
@@ -1847,6 +1847,22 @@
     "fr": "09 — FIELD · Terrain — exploration",
     "en": "09 — FIELD · Exploration"
   },
+  "project.gallery.slide.9": {
+    "fr": "10 — CREATURES · Spécimen — enclos dans la brume",
+    "en": "10 — CREATURES · Specimen in a foggy enclosure"
+  },
+  "project.gallery.slide.10": {
+    "fr": "11 — CREATURES · Spécimens — la meute",
+    "en": "11 — CREATURES · The pack"
+  },
+  "project.gallery.slide.11": {
+    "fr": "12 — FIELD · Terrain — capture au fusil de précision",
+    "en": "12 — FIELD · Capture with a precision rifle"
+  },
+  "project.gallery.slide.12": {
+    "fr": "13 — CREATURES · Spécimen — stégosaure",
+    "en": "13 — CREATURES · Specimen — stegosaurus"
+  },
   "project02.gallery.slide.0": {
     "fr": "01 — ENVIRONMENT · Extérieur — jour",
     "en": "01 — ENVIRONMENT · Outside — daytime"
@@ -2040,8 +2056,8 @@
     "en": "The next contract is waiting"
   },
   "project.cta.status": {
-    "fr": "Jurassic Containment est actuellement en développement.",
-    "en": "Jurassic Containment is currently in development."
+    "fr": "Lakeust Hunt: Containment est actuellement en développement.",
+    "en": "Lakeust Hunt: Containment is currently in development."
   },
   "project02.hunt.kicker": {
     "fr": "Le monde d'après",

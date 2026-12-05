@@ -15,7 +15,7 @@
     @section('cat', 'Studio')
 
     @php
-        /* Contrairement à Jurassic Containment, Novum n'a pas une bibliothèque
+        /* Contrairement à Lakeust Hunt: Containment, Novum n'a pas une bibliothèque
            de captures « monde » aussi large (pas de variantes hq-… ou env-…
            par lieu) : cette fiche s'appuie donc davantage sur le texte —
            voir $journal, tiré directement du lore fourni — et moins sur des
@@ -262,7 +262,7 @@
 
     {{-- ==================================================================
          ENVIRONMENT — cycle jour / nuit (motion.js, 2 états — pas de
-         troisième variante disponible pour Novum, contrairement à Jurassic)
+         troisième variante disponible pour Novum, contrairement à Lakeust Hunt)
     =================================================================== --}}
     <section class="section-tight">
         <div class="wrap">
@@ -329,7 +329,7 @@
 
     {{-- ==================================================================
          JOURNAL — extraits du lore fourni, en remplacement du corridor HQ
-         de Jurassic (qui suppose cinq visuels d'intérieur distincts que
+         de Lakeust Hunt (qui suppose cinq visuels d'intérieur distincts que
          Novum n'a pas encore) : ici, le texte porte le "monde" à la place
          des images.
     =================================================================== --}}

@@ -1,7 +1,7 @@
 @extends('layouts.site')
 
 @section('title', 'Nos Jeux — Lakeust Works')
-@section('description', "Les jeux de Lakeust Studio : Jurassic Containment (FPS coopératif), Ankronic (RTS) et Novum (survie). Moteur, statut et fiches détaillées.")
+@section('description', "Les jeux de Lakeust Studio : Lakeust Hunt: Containment (FPS coopératif), Ankronic (RTS) et Novum (survie). Moteur, statut et fiches détaillées.")
 @section('cat', 'Studio')
 
 @section('content')
@@ -25,13 +25,13 @@
            remplir la grille). Un seul featured — celui réellement en
            production. Les champs non confirmés (durée exacte, plateformes,
            date de sortie...) restent volontairement vagues plutôt
-           qu'inventés — voir project.blade.php pour Jurassic Containment,
+           qu'inventés — voir project.blade.php pour Lakeust Hunt: Containment,
            seul titre avec une vraie fiche détaillée ailleurs sur le site. */
         $games = [
             [
                 'route' => 'studio.project01',
-                'id' => 'jurassic-containment', 'n' => '01',
-                'titre' => 'Jurassic Containment',
+                'id' => 'lakeust-hunt-containment', 'n' => '01',
+                'titre' => 'Lakeust Hunt: Containment',
                 'genre' => ['fr' => 'Coopératif · FPS', 'en' => 'Co-op · FPS'],
                 'moteur' => 'Unity 6', 'langage' => 'C#',
                 'depuis' => ['fr' => 'Depuis 2026', 'en' => 'Since 2026'],

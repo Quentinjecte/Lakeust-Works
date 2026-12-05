@@ -159,11 +159,11 @@
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-8)">
             <a data-reveal="rise" data-magnet="1" data-barba-prevent href="{{ route('studio.project01') }}" style="display:block;color:inherit;border-radius:var(--radius-lg);overflow:hidden;background:rgba(35,37,50,.6);box-shadow:var(--shadow-sm);transition:box-shadow .35s ease,transform .35s ease">
                 <div style="position:relative;aspect-ratio:4/3">
-                    <img src="{{ asset('images/jurassic-containment/hero-attack.webp') }}" alt="Jurassic Containment" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+                    <img src="{{ asset('images/jurassic-containment/hero-attack.webp') }}" alt="Lakeust Hunt: Containment" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
                 </div>
                 <div style="padding:var(--space-8)">
                     <div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-300);margin-bottom:var(--space-3)">Games · Unity 6</div>
-                    <div style="font-family:var(--font-heading);font-size:20px;letter-spacing:-.01em;margin-bottom:var(--space-3)">Jurassic Containment</div>
+                    <div style="font-family:var(--font-heading);font-size:20px;letter-spacing:-.01em;margin-bottom:var(--space-3)">Lakeust Hunt: Containment</div>
                     <p style="margin:0;font-size:14px;line-height:1.6;color:var(--text-3);text-wrap:pretty"><span class="i18n-fr">Chasse coopérative en première personne — traquer et contenir des spécimens dangereux, en équipe.</span><span class="i18n-en">First-person co-op hunting — track and contain dangerous specimens as a team.</span></p>
                 </div>
             </a>
