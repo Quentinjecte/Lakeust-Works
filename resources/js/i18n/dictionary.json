@@ -1847,6 +1847,10 @@
     "fr": "09 — FIELD · Terrain — exploration",
     "en": "09 — FIELD · Exploration"
   },
+  "project.video.label": {
+    "fr": "Vue en jeu",
+    "en": "In-game view"
+  },
   "project.gallery.slide.9": {
     "fr": "10 — CREATURES · Spécimen — enclos dans la brume",
     "en": "10 — CREATURES · Specimen in a foggy enclosure"

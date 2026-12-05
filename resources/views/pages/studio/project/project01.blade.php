@@ -530,6 +530,21 @@
     </section>
 
     {{-- ==================================================================
+         VIDÉO — vue en jeu
+    =================================================================== --}}
+    <section class="section">
+        <div class="wrap">
+            <div style="display:flex;align-items:center;gap:var(--s-4);margin-bottom:var(--s-5);">
+                <span class="label" data-reveal="rise" data-i18n="project.video.label">Vue en jeu</span>
+                <span class="mark" data-reveal="line" style="flex:1;"></span>
+            </div>
+            <div data-reveal="frame" style="position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg,14px);overflow:hidden;background:#000;box-shadow:var(--shadow-sm);">
+                <video src="{{ asset('videos/lakeust-hunt/containment-view-1.mp4') }}" controls preload="metadata" playsinline aria-label="Lakeust Hunt: Containment — vue en jeu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+            </div>
+        </div>
+    </section>
+
+    {{-- ==================================================================
          SCREENSHOT GALLERY — carousel
     =================================================================== --}}
     <section class="section" id="galerie">
