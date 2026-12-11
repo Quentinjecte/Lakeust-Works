@@ -70,9 +70,13 @@ Route::get('/studio-lab', function () {
     return view('pages.studio.lab');
 })->name('studio.lab');
 
-Route::get('/studio-projet01', function () {
+Route::get('/studio-jurassic-containment', function () {
     return view('pages.studio.project.project01');
 })->name('studio.project01');
+
+// Ancienne adresse de la fiche (non nommée : export:static ne la fige pas, il écrit
+// lui-même une page de redirection, voir $legacy dans routes/console.php).
+Route::redirect('/studio-projet01', '/studio-jurassic-containment', 301);
 
 Route::get('/studio-projet02', function () {
     return view('pages.studio.project.project02');

@@ -1,7 +1,7 @@
 @extends('layouts.site')
 
-@section('title', 'Lakeust Hunt: Containment — Lakeust Works')
-@section('description', "Lakeust Hunt: Containment : jeu coopératif de chasse en première personne sous Unity 6 — traquer et contenir des spécimens dangereux, en équipe.")
+@section('title', 'Jurassic Containment — Lakeust Works')
+@section('description', "Jurassic Containment : jeu coopératif de chasse en première personne sous Unity 6 — traquer et contenir des spécimens dangereux, en équipe.")
 
 @section('content')
 <head>
@@ -108,7 +108,7 @@
         <div class="wrap" style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:var(--s-8);">
             <div data-reveal="mask">
                 <span class="mask-line"><span class="label" style="display:block;margin-bottom:var(--s-3);" data-i18n="project.hero.kicker">En développement — PC</span></span>
-                <span class="mask-line"><h1 class="t-display">Lakeust Hunt: Containment</h1></span>
+                <span class="mask-line"><h1 class="t-display">Jurassic Containment</h1></span>
             </div>
             <p class="t-lead" data-reveal="blur" data-reveal-delay="180" style="margin-top:var(--s-4);max-width:46ch;">
                 <span data-i18n="project.hero.tagline">Traquez. Confinez. Survivez.</span> <span data-i18n="project.hero.lead">Un jeu de chasse coopératif en première personne, où chaque mission vous confronte à des créatures préhistoriques imprévisibles.</span>
@@ -149,7 +149,7 @@
                     <span class="label" data-reveal="rise" data-i18n="project.hunt.kicker">La chasse a commencé</span>
                     <h2 class="t-h2" data-reveal="rise" style="margin-top:var(--s-2);" data-i18n="project.hunt.title">Traquer. Observer. Préparer. Contenir.</h2>
                     <p class="t-body" data-reveal="blur" style="margin-top:var(--s-3);" data-i18n="project.hunt.p1">
-                        Lakeust Hunt: Containment est un jeu coopératif de chasse en première personne. Rejoignez une
+                        Jurassic Containment est un jeu coopératif de chasse en première personne. Rejoignez une
                         équipe de contractants envoyés sur des zones isolées pour localiser, traquer et contenir
                         des spécimens dangereux.
                     </p>
@@ -281,7 +281,7 @@
             </p>
             <p class="t-body" data-reveal="blur" data-reveal-delay="240" style="margin-top:var(--s-3);" data-i18n="project.atmo.p2">
                 Entre les arbres, quelque chose bouge. Vous ne savez pas encore quoi. Vous savez seulement que
-                vous n'avez pas beaucoup de temps. Lakeust Hunt: Containment cherche à construire une tension
+                vous n'avez pas beaucoup de temps. Jurassic Containment cherche à construire une tension
                 constante autour de la chasse, de l'exploration et de l'inconnu.
             </p>
         </div>
@@ -518,7 +518,7 @@
                 <span class="label" data-reveal="rise" data-i18n="project.ui.kicker">Interface / Immersion</span>
                 <h2 class="t-h2" data-reveal="rise" style="margin-top:var(--s-2);" data-i18n="project.ui.title">L'interface fait partie de l'univers</h2>
                 <p class="t-body" data-reveal="blur" style="margin-top:var(--s-3);" data-i18n="project.ui.lead">
-                    Dans Lakeust Hunt: Containment, l'interface ne se contente pas d'afficher des informations. Elle
+                    Dans Jurassic Containment, l'interface ne se contente pas d'afficher des informations. Elle
                     fait partie de l'univers. Du quartier général aux briefings de mission, chaque écran est
                     conçu comme un outil utilisé par les contractants de Lakeust BioGen.
                 </p>
@@ -539,7 +539,7 @@
                 <span class="mark" data-reveal="line" style="flex:1;"></span>
             </div>
             <div data-reveal="frame" style="position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg,14px);overflow:hidden;background:#000;box-shadow:var(--shadow-sm);">
-                <video src="{{ asset('videos/lakeust-hunt/containment-view-1.mp4') }}" controls preload="metadata" playsinline aria-label="Lakeust Hunt: Containment — vue en jeu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+                <video src="{{ asset('videos/lakeust-hunt/containment-view-1.mp4') }}" controls preload="metadata" playsinline aria-label="Jurassic Containment — vue en jeu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
             </div>
         </div>
     </section>
@@ -560,7 +560,7 @@
             {{-- Légendes/alt de la galerie : pas encore traduites (restent en
                  français quelle que soit la langue choisie). --}}
             <div class="carousel" data-carousel data-mode="perspective" data-autoplay="6500" aria-roledescription="carousel">
-                <div class="carousel-viewport" data-carousel-viewport aria-label="Galerie de Lakeust Hunt: Containment">
+                <div class="carousel-viewport" data-carousel-viewport aria-label="Galerie de Jurassic Containment">
                     @foreach ($gallery as $n => $slide)
                         <figure class="carousel-slide">
                             <div class="media media-16-9"><img src="{{ $slide['src'] }}" alt="{{ $slide['cap'] }}"></div>
@@ -595,7 +595,7 @@
             <span class="label" data-reveal="rise" data-i18n="project.dev.kicker">Développement</span>
             <h2 class="t-h2" data-reveal="rise" style="margin-top:var(--s-2);max-width:40ch;" data-i18n="project.dev.title">Actuellement en développement</h2>
             <p class="t-body" data-reveal="blur" style="margin-top:var(--s-3);max-width:56ch;" data-i18n="project.dev.lead">
-                Lakeust Hunt: Containment est actuellement en développement. Le projet évolue progressivement autour
+                Jurassic Containment est actuellement en développement. Le projet évolue progressivement autour
                 de plusieurs axes :
             </p>
             <div class="grid-2" style="margin-top:var(--s-6);" data-reveal="stagger">
@@ -621,7 +621,7 @@
                 <span class="mask-line"><h2 class="t-h1" data-i18n="project.cta.title">Le prochain contrat vous attend</h2></span>
             </div>
             <p class="t-body" data-reveal="blur" data-reveal-delay="120" data-i18n="project.cta.status">
-                Lakeust Hunt: Containment est actuellement en développement.
+                Jurassic Containment est actuellement en développement.
             </p>
             <div style="display:flex;flex-wrap:wrap;gap:var(--s-3);" data-reveal="stagger">
                 <a class="btn" href="{{ route('studio.works') }}"><span data-i18n="project.cta.allworks">Tous les travaux</span> <span class="arrow" aria-hidden="true">→</span></a>

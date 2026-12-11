@@ -119,6 +119,20 @@ Artisan::command('export:static {--out=dist}', function () {
         $out.'/index.php', $out.'/.htaccess', $out.'/hot',
     ], fn ($f) => File::exists($f)));
 
+    /* Anciennes adresses : un hébergeur statique ne sait pas rediriger, on écrit donc une
+       petite page qui renvoie vers la nouvelle (meta refresh + canonical, lisible par les
+       moteurs de recherche). Ancien => nouveau. */
+    $legacy = ['/studio-projet01' => '/studio-jurassic-containment'];
+    foreach ($legacy as $old => $new) {
+        $html = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Redirection</title>'
+            . '<meta name="robots" content="noindex"><link rel="canonical" href="' . config('app.url') . $new . '">'
+            . '<meta http-equiv="refresh" content="0; url=' . $new . '/"></head>'
+            . '<body><a href="' . $new . '/">' . $new . '</a></body></html>';
+        File::ensureDirectoryExists($out . $old);
+        File::put($out . $old . '/index.html', $html);
+        $this->info("OK  $old -> $new (redirection)");
+    }
+
     File::put($out.'/.nojekyll', '');
     File::put($out.'/CNAME', 'lakeust.works');
 
