@@ -157,7 +157,7 @@
             <span class="i18n-fr">Ce qui tourne, pas ce qui est promis.</span><span class="i18n-en">What runs, not what is promised.</span>
         </h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-8)">
-            <a data-reveal="rise" data-magnet="1" data-barba-prevent href="{{ route('studio.project01') }}" style="display:block;color:inherit;border-radius:var(--radius-lg);overflow:hidden;background:rgba(35,37,50,.6);box-shadow:var(--shadow-sm);transition:box-shadow .35s ease,transform .35s ease">
+            <a data-reveal="rise" data-magnet="1" data-barba-prevent href="{{ route('studio.jurassic-containment') }}" style="display:block;color:inherit;border-radius:var(--radius-lg);overflow:hidden;background:rgba(35,37,50,.6);box-shadow:var(--shadow-sm);transition:box-shadow .35s ease,transform .35s ease">
                 <div style="position:relative;aspect-ratio:4/3">
                     <img src="{{ asset('images/jurassic-containment/hero-attack.webp') }}" alt="Jurassic Containment" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
                 </div>

@@ -2,7 +2,7 @@
 
 @section('title', 'Jurassic Containment — Lakeust Web')
 @section('description', "Fiche projet Lakeust Web : Jurassic Containment, jeu coopératif de chasse en première personne sous Unity 6.")
-@section('canonical', route('studio.project01'))
+@section('canonical', route('studio.jurassic-containment'))
 
 @section('sub-content')
     {{-- resources/js/pages/project.js n'est plus une entrée Vite statique :

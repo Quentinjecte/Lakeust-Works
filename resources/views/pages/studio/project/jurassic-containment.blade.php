@@ -241,8 +241,8 @@
              système i18n, reste en français pour l'instant. --}}
         <div data-env-stage style="position:relative;height:100vh;overflow:hidden;margin-top:var(--s-7);background:#05050a;">
             <img data-env-layer src="{{ $img('env-day-03.webp') }}" alt="Zone d'opération de jour" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
-            <img data-env-layer src="{{ $img('env-night-02.webp') }}" alt="Zone d'opération de nuit" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;">
-            <img data-env-layer src="{{ $img('env-fog-02.webp') }}" alt="Zone d'opération sous le brouillard" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;">
+            <img data-env-layer src="{{ $img('env-sunset-02.webp') }}" alt="Zone d'opération de nuit" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;">
+            <img data-env-layer src="{{ $img('env-fog-05.webp') }}" alt="Zone d'opération sous le brouillard" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;">
 
             <div style="position:absolute;inset:0;background:linear-gradient(0deg, rgba(5,5,10,.85), transparent 40%);"></div>
 
@@ -296,21 +296,21 @@
             <h2 class="t-h1" data-reveal="mask"><span class="mask-line"><span data-i18n="project.hq.title">Vos opérations. Votre préparation.</span></span></h2>
         </div>
 
-        <div data-corridor-stage style="position:relative;height:100vh;overflow:hidden;margin-top:var(--s-7);background:linear-gradient(180deg,var(--bg),var(--bg-1) 55%,var(--bg));perspective:900px;perspective-origin:50% 50%;">
+        <div data-corridor-stage style="--cs:1.7;position:relative;height:100vh;overflow:hidden;margin-top:var(--s-7);background:linear-gradient(180deg,var(--bg),var(--bg-1) 55%,var(--bg));perspective:900px;perspective-origin:50% 50%;">
             <div data-corridor style="position:absolute;inset:0;transform-style:preserve-3d;will-change:transform;">
-                <div data-plane="-6400" data-plane-x="-280" data-plane-y="-40" data-plane-rot="-2" style="position:absolute;left:50%;top:50%;width:min(30vw,420px);aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
+                <div data-plane="-6400" data-plane-x="-280" data-plane-y="-40" data-plane-rot="-2" style="position:absolute;left:50%;top:50%;width:calc(min(30vw,420px)*var(--cs));aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
                     <img src="{{ $img('hq-hangar-01.webp') }}" alt="Hangar du quartier général" style="width:100%;height:100%;object-fit:cover;">
                 </div>
-                <div data-plane="-4800" data-plane-x="260" data-plane-y="60" data-plane-rot="3" style="position:absolute;left:50%;top:50%;width:min(26vw,360px);aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
+                <div data-plane="-4800" data-plane-x="260" data-plane-y="60" data-plane-rot="3" style="position:absolute;left:50%;top:50%;width:calc(min(26vw,360px)*var(--cs));aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
                     <img src="{{ $img('hq-briefing.webp') }}" alt="Écran de briefing de mission" style="width:100%;height:100%;object-fit:cover;">
                 </div>
-                <div data-plane="-3200" data-plane-x="-200" data-plane-y="140" style="position:absolute;left:50%;top:50%;width:min(28vw,400px);aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
+                <div data-plane="-3200" data-plane-x="-200" data-plane-y="140" style="position:absolute;left:50%;top:50%;width:calc(min(28vw,400px)*var(--cs));aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
                     <img src="{{ $img('hq-shop.webp') }}" alt="Interface d'équipement du quartier général" style="width:100%;height:100%;object-fit:cover;">
                 </div>
-                <div data-plane="-1600" data-plane-x="280" data-plane-y="-140" data-plane-rot="-3" style="position:absolute;left:50%;top:50%;width:min(26vw,360px);aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
+                <div data-plane="-1600" data-plane-x="280" data-plane-y="-140" data-plane-rot="-3" style="position:absolute;left:50%;top:50%;width:calc(min(26vw,360px)*var(--cs));aspect-ratio:4/3;border:1px solid var(--line-2);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
                     <img src="{{ $img('hq-range.webp') }}" alt="Centre de tir du quartier général" style="width:100%;height:100%;object-fit:cover;">
                 </div>
-                <div data-plane="-200" data-plane-x="0" data-plane-y="0" style="position:absolute;left:50%;top:50%;width:min(34vw,480px);aspect-ratio:16/9;border:1px solid var(--accent-dim);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
+                <div data-plane="-200" data-plane-x="0" data-plane-y="0" style="position:absolute;left:50%;top:50%;width:calc(min(34vw,480px)*var(--cs));aspect-ratio:16/9;border:1px solid var(--accent-dim);background:linear-gradient(140deg,var(--bg-2),var(--bg) 65%);overflow:hidden;">
                     <img src="{{ $img('hq-hangar-02.webp') }}" alt="Espace d'équipe du quartier général" style="width:100%;height:100%;object-fit:cover;">
                 </div>
             </div>
@@ -426,14 +426,14 @@
             <div style="position:relative;width:min(1080px,88vw);height:min(66vh,560px);">
                 <article data-strand style="position:absolute;left:50%;top:50%;translate:-50% -50%;width:clamp(190px,21vw,290px);display:flex;flex-direction:column;gap:var(--s-3);will-change:transform,filter;text-align:left;">
                     <span style="display:block;aspect-ratio:3/4;border:1px solid var(--line-2);overflow:hidden;">
-                        <img src="{{ $img('dino-stegosaurus.webp') }}" alt="Stégosaure" style="width:100%;height:100%;object-fit:cover;object-position:47% 43%;">
+                        <img src="{{ $img('shot-stegosaure.webp') }}" alt="Stégosaure" style="width:100%;height:100%;object-fit:cover;object-position:47% 43%;">
                     </span>
                     <span class="label" data-i18n="project.dino.stegosaurus">Stégosaure</span>
                     <span class="t-h3" data-strand-name style="font-weight:200;" data-i18n="project.strand.observe">Observer</span>
                 </article>
                 <article data-strand style="position:absolute;left:50%;top:50%;translate:-50% -50%;width:clamp(190px,21vw,290px);display:flex;flex-direction:column;gap:var(--s-3);will-change:transform,filter;text-align:left;">
                     <span style="display:block;aspect-ratio:3/4;border:1px solid var(--line-2);overflow:hidden;">
-                        <img src="{{ $img('dino-raptor.webp') }}" alt="Raptor" style="width:100%;height:100%;object-fit:cover;object-position:52% 54%;">
+                        <img src="{{ $img('shot-meute.webp') }}" alt="Raptor" style="width:100%;height:100%;object-fit:cover;object-position:52% 54%;">
                     </span>
                     <span class="label">Raptor</span>
                     <span class="t-h3" data-strand-name style="font-weight:200;" data-i18n="project.strand.track">Traquer</span>
@@ -511,8 +511,8 @@
     =================================================================== --}}
     <section class="section">
         <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;">
-            <div class="media media-4-3 media-hover" data-reveal="frame" style="order:2;">
-                <img src="{{ $img('hq-range.webp') }}" alt="Centre de tir du quartier général">
+            <div class="media media-hover" data-reveal="frame" style="order:2;">
+                <img src="{{ $img('08_brouillard_hud.png') }}" alt="Centre de tir du quartier général">
             </div>
             <div style="order:1;">
                 <span class="label" data-reveal="rise" data-i18n="project.ui.kicker">Interface / Immersion</span>
@@ -539,7 +539,7 @@
                 <span class="mark" data-reveal="line" style="flex:1;"></span>
             </div>
             <div data-reveal="frame" style="position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg,14px);overflow:hidden;background:#000;box-shadow:var(--shadow-sm);">
-                <video src="{{ asset('videos/lakeust-hunt/containment-view-1.mp4') }}" controls preload="metadata" playsinline aria-label="Jurassic Containment — vue en jeu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+                <video src="{{ asset('videos/lakeust-hunt/map-lake-raptor.mp4') }}" controls preload="metadata" playsinline aria-label="Jurassic Containment — vue en jeu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
             </div>
         </div>
     </section>

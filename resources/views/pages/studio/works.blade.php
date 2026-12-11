@@ -29,7 +29,7 @@
            seul titre avec une vraie fiche détaillée ailleurs sur le site. */
         $games = [
             [
-                'route' => 'studio.project01',
+                'route' => 'studio.jurassic-containment',
                 'id' => 'jurassic-containment', 'n' => '01',
                 'titre' => 'Jurassic Containment',
                 'genre' => ['fr' => 'Coopératif · FPS', 'en' => 'Co-op · FPS'],

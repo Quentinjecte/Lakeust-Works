@@ -194,11 +194,14 @@ const TRANSITIONS = [
 
 /* pages/project.js pilote data-env-stage/data-corridor-stage/data-braid —
    présents sur toute fiche produit détaillée, pas seulement /projet : les
-   fiches Studio (studio.project01, studio.project02, ...) le chargent aussi.
-   Un simple isProjectPage(namespace) plutôt qu'une liste figée : le namespace
-   vient du nom de route Blade, donc toute nouvelle fiche studio.projetNN
-   matche automatiquement sans repasser ici. */
-const isProjectPage = namespace => namespace === 'web.project' || namespace.startsWith('studio.project');
+   fiches Studio (studio.jurassic-containment, studio.project02, ...) le chargent aussi.
+   Le namespace vient du nom de route Blade : studio.projectNN (Novum, ...) matche
+   par préfixe, mais une fiche dont la route porte le nom du jeu — comme
+   studio.jurassic-containment — doit être ajoutée à STUDIO_PROJECT_ROUTES, sinon
+   project.js ne se charge jamais sur elle (reveals, décors animés, parallaxe). */
+const STUDIO_PROJECT_ROUTES = ['studio.jurassic-containment'];
+const isProjectPage = namespace => namespace === 'web.project' || namespace.startsWith('studio.project')
+  || STUDIO_PROJECT_ROUTES.includes(namespace);
 
 function bootPageSystems(root, namespace) {
   initPage(root);

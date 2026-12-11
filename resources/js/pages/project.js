@@ -178,8 +178,14 @@ function setupBraid(M, root) {
   if (!stage) return;
   const front = stage.querySelector('[data-braid-front]');
   const names = [...stage.querySelectorAll('[data-strand-name]')].map(e => e.textContent.trim());
+  /* 3 brins : chacun passe au premier plan à tous les 1/3 de tour. Pour l'enchaînement
+     Observer → Traquer → S'adapter puis l'arrêt sur le dernier, il faut 2/3 de tour
+     (turns négatif = sens inverse, qui respecte l'ordre des brins dans le HTML).
+     Le défaut de braid() (1.35) repasse par le premier brin et dépasse la fin. */
   M.braid(stage, {
     anticipatePin: 0,
+    turns: -2 / 3,
+    length: 3000,
     onUpdate: (p, i) => { if (front) front.textContent = names[i] || ''; },
   });
 }
