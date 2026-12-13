@@ -1,4 +1,4 @@
-@extends('layouts.site')
+@extends('layouts.site') 
 
 @section('title', 'Nos Jeux — Lakeust Works')
 @section('description', "Les jeux de Lakeust Studio : Jurassic Containment (FPS coopératif), Ankronic (RTS) et Novum (survie). Moteur, statut et fiches détaillées.")
