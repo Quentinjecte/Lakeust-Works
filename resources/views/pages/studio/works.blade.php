@@ -39,7 +39,7 @@
                 'plateformes' => 'PC · Steam',
                 'statut' => ['fr' => 'En production', 'en' => 'In production'],
                 'sortie' => ['fr' => 'Non annoncée', 'en' => 'Not announced'],
-                'lien' => null,
+                'lien' => https://lakeust-works.itch.io/jurassic-containment,
                 'img' => asset('images/jurassic-containment/hero-attack.webp'),
                 'img2' => asset('images/jurassic-containment/env-day-02.webp'),
                 'chapo' => ['fr' => "Lakeust BioGen travaillait sur le clonage de dinosaures — le confinement a échoué. À vous de sécuriser et contenir les spécimens.",
