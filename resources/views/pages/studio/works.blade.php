@@ -1,4 +1,4 @@
-@extends('layouts.site') 
+@extends('layouts.site')
 
 @section('title', 'Nos Jeux — Lakeust Works')
 @section('description', "Les jeux de Lakeust Studio : Jurassic Containment (FPS coopératif), Ankronic (RTS) et Novum (survie). Moteur, statut et fiches détaillées.")
@@ -39,7 +39,7 @@
                 'plateformes' => 'PC · Steam',
                 'statut' => ['fr' => 'En production', 'en' => 'In production'],
                 'sortie' => ['fr' => 'Non annoncée', 'en' => 'Not announced'],
-                'lien' => https://lakeust-works.itch.io/jurassic-containment,
+                'lien' => 'https://lakeust-works.itch.io/jurassic-containment',
                 'img' => asset('images/jurassic-containment/hero-attack.webp'),
                 'img2' => asset('images/jurassic-containment/env-day-02.webp'),
                 'chapo' => ['fr' => "Lakeust BioGen travaillait sur le clonage de dinosaures — le confinement a échoué. À vous de sécuriser et contenir les spécimens.",
