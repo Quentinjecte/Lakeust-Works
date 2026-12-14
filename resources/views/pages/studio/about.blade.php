@@ -24,13 +24,50 @@
     @endphp
  </head>
 
+    <!-- ==================================================================
+                                01 - HEADER
+    =================================================================== -->
    {{-- padding-top en max(19vh, 100px) : voir web/about.blade.php pour le
         détail — la nav fixe (opaque, ~73px) peut passer au-dessus de 19vh
         seul sur un viewport court, cachant le titre derrière la barre. --}}
-   <section id="top" style="position:relative;min-height:640px;overflow:hidden;background:#07080e">
-        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:max(19vh, 100px) var(--space-8) 0;pointer-events:none">
+   <section id="top" class="st-hero" style="position:relative;min-height:max(640px,88vh);overflow:hidden;background:#07080e">
+        {{-- Fond : fondu enchaîné lent entre trois captures du jeu (CSS pur, sans JS). --}}
+        <style>
+            .st-hero__bg { position:absolute; inset:0; z-index:0; }
+            .st-hero__bg img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0;
+                animation:st-hero-fade 24s linear infinite; will-change:opacity,transform; }
+            .st-hero__bg img:nth-child(2) { animation-delay:8s; }
+            .st-hero__bg img:nth-child(3) { animation-delay:16s; }
+            @keyframes st-hero-fade {
+                0%   { opacity:0; transform:scale(1.02); }
+                6%   { opacity:1; }
+                33%  { opacity:1; }
+                39%  { opacity:0; transform:scale(1.10); }
+                100% { opacity:0; transform:scale(1.10); }
+            }
+            @media (prefers-reduced-motion:reduce) {
+                .st-hero__bg img { animation:none; }
+                .st-hero__bg img:first-child { opacity:1; }
+            }
+        </style>
+        <div class="st-hero__bg" aria-hidden="true">
+            <img src="{{ asset('images/jurassic-containment/hero-attack.webp') }}" alt="" decoding="async">
+            <img src="{{ asset('images/jurassic-containment/env-fog-01.webp') }}" alt="" loading="lazy" decoding="async">
+            <img src="{{ asset('images/jurassic-containment/env-sunset-01.webp') }}" alt="" loading="lazy" decoding="async">
+        </div>
+        {{-- voile : assombrit les captures pour garder le titre lisible et se fond dans le bandeau du dessous --}}
+        <div aria-hidden="true" style="position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(90% 70% at 50% 40%,rgba(7,8,14,.30),rgba(7,8,14,.78) 100%),linear-gradient(180deg,rgba(7,8,14,.55) 0%,rgba(7,8,14,.20) 45%,#07080e 100%)"></div>
+
+        <div style="position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:max(19vh, 100px) var(--space-8) 0;pointer-events:none">
             <h1 class="textured gradient2" data-hero="1" style="margin:0;font-size:clamp(44px,8.4vw,132px);line-height:.94;letter-spacing:-.03em;font-weight:500;text-shadow:0 0 90px rgba(232,222,198,.28)">LAKEUST STUDIO</h1>
-            <div data-hero="1" style="width:min(560px,80vw);height:1px;margin:var(--space-8) 0;background:linear-gradient(90deg,transparent,var(--accent-700) 48px,var(--accent-700) calc(100% - 48px),transparent)"></div>
+            <div data-hero="1" style="width:min(560px,80vw);height:1px;margin:var(--space-8) 0 var(--space-6);background:linear-gradient(90deg,transparent,var(--accent-700) 48px,var(--accent-700) calc(100% - 48px),transparent)"></div>
+            <p data-hero="1" style="margin:0;max-width:52ch;font-size:clamp(15px,1.5vw,19px);line-height:1.6;color:var(--text-2)">
+                <span class="i18n-fr">Jeux Unity, shaders et effets visuels, du prototype à la production.</span><span class="i18n-en">Unity games, shaders and visual effects, from prototype to production.</span>
+            </p>
+            <div data-hero="1" style="display:flex;flex-wrap:wrap;gap:var(--space-4);justify-content:center;margin-top:calc(var(--space-8)*1.2);pointer-events:auto">
+                <a class="btn btn-primary" href="{{ route('studio.works') }}" data-magnet="1"><span class="i18n-fr">Voir nos jeux</span><span class="i18n-en">See our games</span></a>
+                <a class="btn btn-ghost" href="#contact" data-magnet="1"><span class="i18n-fr">Nous contacter</span><span class="i18n-en">Contact us</span></a>
+            </div>
         </div>
     </section>
 
