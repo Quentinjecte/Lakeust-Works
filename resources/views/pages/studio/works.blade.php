@@ -167,6 +167,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:var(--space-4);margin-top:calc(var(--space-8)*2)">
                 <a class="btn btn-primary" href="#{{ $featured['id'] }}"><span class="i18n-fr">Lire la fiche</span><span class="i18n-en">Read the entry</span></a>
                 <a class="btn btn-ghost" href="#catalogue"><span class="i18n-fr">Tous les jeux</span><span class="i18n-en">All games</span></a>
+                @include('partials.game-social', ['variant' => 'icons'])
             </div>
         </div>
 
@@ -251,8 +252,9 @@
                         @endforeach
                     </div>
                     @if ($g['route'])
-                    <div style="display:flex;gap:var(--space-4);">
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);">
                         <a class="btn btn-primary" href="{{ route($g['route']) }}"><span class="i18n-fr">Lire la fiche</span><span class="i18n-en">Read the entry</span></a>
+                        @include('partials.game-social', ['variant' => 'icons'])
                     </div>
                     @endif
                 </div>

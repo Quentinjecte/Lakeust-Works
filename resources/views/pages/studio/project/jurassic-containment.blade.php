@@ -113,7 +113,10 @@
             <p class="t-lead" data-reveal="blur" data-reveal-delay="180" style="margin-top:var(--s-4);max-width:46ch;">
                 <span data-i18n="project.hero.tagline">Traquez. Confinez. Survivez.</span> <span data-i18n="project.hero.lead">Un jeu de chasse coopératif en première personne, où chaque mission vous confronte à des créatures préhistoriques imprévisibles.</span>
             </p>
-            <div style="display:flex;flex-wrap:wrap;gap:var(--s-4);align-items:center;margin-top:var(--s-6);" data-reveal="stagger" data-reveal-delay="320">
+            <div style="margin-top:var(--s-6);" data-reveal="rise" data-reveal-delay="260">
+                @include('partials.game-social', ['variant' => 'hero'])
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:var(--s-4);align-items:center;margin-top:var(--s-4);" data-reveal="stagger" data-reveal-delay="320">
                 <a class="btn" href="#projet"><span aria-hidden="true">▷</span> <span data-i18n="project.hero.cta.discover">Découvrir le projet</span> <span class="arrow" aria-hidden="true">→</span></a>
                 <a class="btn btn-ghost" href="#galerie" data-i18n="project.hero.cta.showcase">Voir le showcase</a>
                 <span class="tag tag-accent">Unity 6</span>
@@ -627,6 +630,7 @@
                 <a class="btn" href="{{ route('studio.works') }}"><span data-i18n="project.cta.allworks">Tous les travaux</span> <span class="arrow" aria-hidden="true">→</span></a>
                 <a class="btn btn-ghost" href="{{ route('studio.about') }}#contact" data-i18n="nav.contact">Contact</a>
             </div>
+            @include('partials.game-social')
         </div>
     </section>
 @endsection

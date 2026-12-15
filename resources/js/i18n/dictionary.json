@@ -323,6 +323,10 @@
     "fr": "Le monde n'est pas prêt. Votre équipe non plus.",
     "en": "The world isn't ready. Neither is your team."
   },
+  "project.social.label": {
+    "fr": "Suivre le développement",
+    "en": "Follow the development"
+  },
   "project.cta.allworks": {
     "fr": "Tous les travaux",
     "en": "All work"
