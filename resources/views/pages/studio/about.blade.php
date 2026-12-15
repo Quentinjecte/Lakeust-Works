@@ -25,7 +25,7 @@
  </head>
 
     <!-- ==================================================================
-                                01 - HEADER 
+                                01 - HEADER
     =================================================================== -->
    {{-- padding-top en max(19vh, 100px) : voir web/about.blade.php pour le
         détail — la nav fixe (opaque, ~73px) peut passer au-dessus de 19vh
