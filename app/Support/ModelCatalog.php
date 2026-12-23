@@ -95,6 +95,43 @@ final class ModelCatalog
                  'en' => "Stone key, top tier of the series."]],
         ];
 
+        $weapon = ['fr' => 'Arme', 'en' => 'Weapon'];
+
+        // Marteaux, du matériau le plus simple au plus rare : slug, nom, triangles, texture, accent, étiquette, matériau (fr, en)
+        $hammers = [
+            ['wood-hammer', 'Marteau en bois', '492', '64 × 32', '#c99a63', 'Bois', 'en bois', 'Wooden'],
+            ['stone-hammer', 'Marteau en pierre', '576', '64 × 32', '#b8c0cc', 'Pierre', 'en pierre', 'Stone'],
+            ['iron-hammer', 'Marteau en fer', '288', '64 × 64', '#d8dde6', 'Fer', 'en fer', 'Iron'],
+            ['gold-hammer', 'Marteau en or', '348', '64 × 64', '#f2c94c', 'Or', 'en or', 'Golden'],
+            ['emerald-hammer', "Marteau d'émeraude", '384', '64 × 64', '#4fd98a', 'Émeraude', "d'émeraude", 'Emerald'],
+            ['diamond-hammer', 'Marteau de diamant', '408', '64 × 64', '#6fe3e8', 'Diamant', 'de diamant', 'Diamond'],
+            ['obsidian-hammer', "Marteau d'obsidienne", '312', '64 × 64', '#9b7bff', 'Obsidienne', "d'obsidienne", 'Obsidian'],
+            ['netherite-hammer', 'Marteau de netherite', '372', '64 × 64', '#9a8a8f', 'Netherite', 'de netherite', 'Netherite'],
+        ];
+        foreach ($hammers as [$slug, $name, $tris, $tex, $accent, $tag, $fr, $en]) {
+            $rows[] = [$slug, $name, $weapon, $tris, $tex, $no, $accent, ['Arme', 'Marteau', $tag],
+                ['fr' => "Marteau {$fr}, modélisé en cubes dans Blockbench et texturé en pixel art.",
+                 'en' => "{$en} hammer, cube-modelled in Blockbench with a pixel-art texture."]];
+        }
+
+        // Épées de légende : slug, nom, triangles, texture, accent, légende (fr, en)
+        $swords = [
+            ['excalibur', 'Excalibur', '816', '64 × 64', '#f2c94c', "l'épée du roi Arthur", "King Arthur's sword"],
+            ['durendal', 'Durendal', '348', '64 × 64', '#7be3ff', "l'épée de Roland", "Roland's sword"],
+            ['joyeuse', 'Joyeuse', '480', '64 × 64', '#e8c26a', "l'épée de Charlemagne", "Charlemagne's sword"],
+            ['hauteclaire', 'Hauteclaire', '396', '128 × 128', '#d8dde6', "l'épée d'Olivier, compagnon de Roland", "the sword of Oliver, Roland's companion"],
+            ['curtana', 'Curtana', '264', '64 × 64', '#a6b0c0', "l'épée de miséricorde du sacre anglais, à la pointe tronquée", 'the English coronation Sword of Mercy, with its blunted tip'],
+            ['gram', 'Gram', '276', '64 × 64', '#7be3a0', "l'épée de Sigurd dans la légende nordique", "Sigurd's sword in Norse legend"],
+            ['tizona', 'Tizona', '444', '64 × 64', '#f5792a', "l'épée du Cid", 'the sword of El Cid'],
+            ['szczerbiec', 'Szczerbiec', '420', '64 × 64', '#b3a9e6', "l'épée du couronnement des rois de Pologne", 'the coronation sword of the Polish kings'],
+            ['kusanagi', 'Kusanagi', '456', '128 × 128', '#9b7bff', "l'épée des trésors impériaux du Japon", 'the sword of the Japanese imperial regalia'],
+        ];
+        foreach ($swords as [$slug, $name, $tris, $tex, $accent, $fr, $en]) {
+            $rows[] = [$slug, $name, $weapon, $tris, $tex, $no, $accent, ['Arme', 'Épée', 'Légende'],
+                ['fr' => "{$name}, {$fr} : une version en cubes et pixel art réalisée dans Blockbench.",
+                 'en' => "{$name}, {$en}, reimagined in cubes and pixel art with Blockbench."]];
+        }
+
         $models = array_map(fn ($r) => $base + [
             'slug' => $r[0], 'src' => 'models/' . $r[0] . '.lwm', 'name' => $r[1], 'category' => $r[2],
             'tris' => $r[3], 'textures' => $r[4], 'rig' => $r[5], 'accent' => $r[6], 'tags' => $r[7], 'desc' => $r[8],

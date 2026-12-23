@@ -348,8 +348,7 @@
                     </p>
                 </div>
                 <div data-reveal="rise" style="display:flex;flex-wrap:wrap;gap:calc(var(--space-6)*1.4);margin-top:calc(var(--space-8)*1.4)">
-                    <a class="link-inline" href="https://www.youtube.com/@quentinjecte" target="_blank" rel="noopener">YouTube</a>
-                    <a class="link-inline" href="https://www.twitch.tv/quentinjecte" target="_blank" rel="noopener">Twitch</a>
+                    @include('partials.game-social', ['variant' => 'icons'])
                     <a class="link-inline" href="https://www.linkedin.com/in/quentin-renaud-562773252/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
